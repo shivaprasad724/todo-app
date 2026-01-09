@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="header-section">
+        <h1 class="app-title"> todo list </h1>
+        <div class="view-switcher">
+            <button class="view-btn active" id="view-todo">Todo List</button>
+            <button class="view-btn" id="view-groceries">Groceries</button>
+            <button class="view-btn" id="view-projects">Projects</button>
+        </div>
+    </div>
+
+    <div class="app-container" id="todo-view">
+        <div class="section">
+            <h1>Todo List</h1>
+            <div class="date-time">9:41 • 26 Dec</div>
+            
+            <div class="todo-summary">
+                <div class="task-category">
+                    <div class="task-count">6</div>
+                    <div>Health</div>
+                </div>
+                <div class="task-category work">
+                    <div class="task-count">5</div>
+                    <div>Work</div>
+                </div>
+                <div class="task-category mental-health">
+                    <div class="task-count">4</div>
+                    <div>Mental Health</div>
+                </div>
+                <div class="task-category others">
+                    <div class="task-count">13</div>
+                    <div>Others</div>
+                </div>
+            </div>
+            
+            <div class="task-item">
+                <input type="checkbox" class="task-checkbox" id="water">
+                <label for="water" class="task-label">Drink 8 glasses of water</label>
+                <span class="task-category-tag">HEALTH</span>
+            </div>
+            
+            <div class="task-item">
+                <input type="checkbox" class="task-checkbox" id="pdf">
+                <label for="pdf" class="task-label">Edit the PDF</label>
+                <span class="task-category-tag">WORK</span>
+            </div>
+            
+            <div class="add-task">
+                <input type="text" id="new-todo" placeholder="Add a new task...">
+                <button id="add-todo-btn">Add</button>
+            </div>
+        </div>
+        
+        <div class="section">
+            <h2>Calendar</h2>
+            <div class="date-time">9:41 • 26 Dec</div>
+            
+            <div class="calendar-grid">
+                <div class="calendar-header">
+                    <div class="calendar-header-cell time-header"></div>
+                    <div class="calendar-header-cell">25</div>
+                    <div class="calendar-header-cell active">26</div>
+                    <div class="calendar-header-cell">27</div>
+                    <div class="calendar-header-cell">28</div>
+                    <div class="calendar-header-cell">29</div>
+                </div>
+                
+                <div class="calendar-row">
+                    <div class="time-cell">6:00</div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell has-event">
+                        <div class="calendar-event">Drink 8 glasses of water</div>
+                    </div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                </div>
+                
+                <div class="calendar-row">
+                    <div class="time-cell">7:00</div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell has-event">i have some work</div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                </div>
+                
+                <div class="calendar-row">
+                    <div class="time-cell">8:00</div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell">i will go to gym</div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                </div>
+                
+                <div class="calendar-row">
+                    <div class="time-cell">9:00</div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell has-event">
+                        <div class="calendar-event">not a  notebook</div>
+                    </div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                </div>
+                
+                <div class="calendar-row">
+                    <div class="time-cell">10:00</div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell has-event">
+                        <div class="calendar-event work-event"> there is no workWork</div>
+                    </div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+
+
+
+                <div class="calendar-row">
+                    <div class="time-cell">11:00</div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                    <div class="date-cell"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="section" id="groceries-view" style="display: none;">
+        <h1>Groceries</h1>
+        
+        <div class="grocery-list">
+            <div>
+                <div class="add-task">
+                    <input type="text" id="new-grocery" placeholder="Add a task...">
+                    <button id="add-grocery-btn">Add</button>
+                </div>
+                
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="honey">
+                    <label for="honey">Manuka honey</label>
+                </div>
+                
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="butter">
+                    <label for="butter">Pesuru butter</label>
+                </div>
+                
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="oil">
+                    <label for="oil">Extra virgin olive oil</label>
+                </div>
+                
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="blueberries">
+                    <label for="blueberries">Blueberries</label>
+                </div>
+                
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="chocolate">
+                    <label for="chocolate">Dark chocolate</label>
+                </div>
+            </div>
+            
+            <div>
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="coffee">
+                    <label for="coffee">Coffee beans</label>
+                </div>
+                
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="cream">
+                    <label for="cream">Whipped cream</label>
+                </div>
+                
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="strawberries">
+                    <label for="strawberries">Strawberries</label>
+                </div>
+                
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="syrup">
+                    <label for="syrup">Organic maple syrup</label>
+                </div>
+                
+                <hr>
+                
+                <h3>To Do List</h3>
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="todo1">
+                    <label for="todo1">...</label>
+                </div>
+                
+                <div class="grocery-item">
+                    <input type="checkbox" class="grocery-checkbox" id="todo2">
+                    <label for="todo2">...</label>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="section" id="projects-view" style="display: none;">
+        <h1>Craftboard Project</h1>
+        
+        <div class="kanban-container">
+            <div class="kanban-column">
+                <h2>Kanban</h2>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="table">
+                    <label for="table">Table</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="list">
+                    <label for="list">List</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="timeline">
+                    <label for="timeline">Timeline</label>
+                </div>
+            </div>
+            
+            <div class="kanban-column">
+                <h2>To-do</h2>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="progress">
+                    <label for="progress">On Progress</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="review">
+                    <label for="review">In Review</label>
+                </div>
+                
+                <div class="project-info">
+                    Create a page where there is info...
+                </div>
+            </div>
+            
+            <div class="kanban-column">
+                <h2>Customer</h2>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="customer">
+                    <label for="customer">Customer</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="high">
+                    <label for="high">High</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="role">
+                    <label for="role">Customer Role</label>
+                </div>
+            </div>
+            
+            <div class="kanban-column">
+                <h2>Super Admin Role</h2>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="num1">
+                    <label for="num1">1</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="num2">
+                    <label for="num2">2</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="num3">
+                    <label for="num3">3</label>
+                </div>
+            </div>
+            
+            <div class="kanban-column">
+                <h2>Settings page</h2>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="media">
+                    <label for="media">Media app</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="medium">
+                    <label for="medium">Medium</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="databoard">
+                    <label for="databoard">DataBoard</label>
+                </div>
+                <div class="kanban-item">
+                    <input type="checkbox" class="kanban-checkbox" id="high2">
+                    <label for="high2">High</label>
+                </div>
+            </div>
+        </div>
+        
+        <div class="project-info" style="margin-top: 20px;">
+            Create a design that displays KPI...
+        </div>
+    </div>
+    
+    <footer>
+        <p>Todo App • Replica of Screenshots • 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
